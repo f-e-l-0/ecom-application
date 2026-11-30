@@ -14,7 +14,7 @@ import java.util.Set;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-@Entity(name= "user")
+@Entity
 @Table(name="users")
 
 public class User {
