@@ -4,9 +4,9 @@ spring:
   application:
     name: user-service
   datasource:
-      url: jdbc:postgresql://localhost:5432/e_com
+      url: jdbc:postgresql://localhost:5432/ecom
       username: postgres
-      password: Felix-2026
+      password: Felix?2030
       driver-class-name: org.postgresql.Driver
       hikari:
         maximum-pool-size: 20
@@ -15,7 +15,7 @@ spring:
         connection-timeout: 20000
   jpa:
     hibernate:
-      ddl-auto: validate
+      ddl-auto: update
     show-sql: false
     properties:
       hibernate:
