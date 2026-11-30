@@ -1,5 +1,5 @@
 sever:
-  port: 8080
+  port: 8082
 spring:
   application:
     name: user-service
@@ -8,6 +8,7 @@ spring:
       username: postgres
       password: Felix?2030
       driver-class-name: org.postgresql.Driver
+
       hikari:
         maximum-pool-size: 20
         minimum-idle: 5
