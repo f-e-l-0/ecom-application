@@ -72,5 +72,5 @@ public class User {
         MALE, FEMALE, OTHER, PREFER_NOT_TO_SAY
     }
 
-    //// used  annotations to eliminate the bilaporate codes
+    //// used  annotations to eliminate the boilerplate codes
 }
