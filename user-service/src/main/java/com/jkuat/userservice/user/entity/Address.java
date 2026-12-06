@@ -31,11 +31,15 @@ public class Address {
     @Column(name = "address_line_1", nullable = false)
     private String addressLine1;
 
+
+
+
     @Column(name = "address_line_2")
     private String addressLine2;
 
     @Column(nullable = false)
     private String city;
+
 
     @Column(nullable = false)
     private String state;
